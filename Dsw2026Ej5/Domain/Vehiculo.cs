@@ -9,10 +9,11 @@ public abstract class Vehiculo
     private string patente;
     private string marca;
     private string modelo;
-    private int anio;
-    private double capacidadCarga;
+    protected int anio;
+    protected double capacidadCarga;
     private Sucursal sucursal;
     private VehiculoTipo tipo;
+
 
     protected Vehiculo(VehiculoTipo tipo, string patente, string marca, string modelo, int anio, double capacidadCarga, Sucursal sucursal)
     {
